@@ -6,6 +6,9 @@ on:
       - 'k8s.py'
       - 'app.py'
       - embed.py
+permissions:
+  contents: read
+
 jobs:
   test-build:
     runs-on: ubuntu-latest
